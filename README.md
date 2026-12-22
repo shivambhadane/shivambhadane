@@ -10,5 +10,3 @@ I build backend and security systems. Computer Engineering student at VIT Pune, 
 </table>
 
 Python · TypeScript · Java · FastAPI · PostgreSQL · Docker
-
-<img src="https://komarev.com/ghpvc/?username=shivambhadane&label=Profile+views&color=0f766e&style=flat" alt="Profile views">
